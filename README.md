@@ -29,7 +29,7 @@ We solve the "Handoff Tax." Instead of siloed frontend and backend teams, we ope
 
 ### 🔗 Connect With Us
 
-* 🌐 **Website:** [exavel.com](https://exavel.com)
+* 🌐 **Website:** [exaveltech.com](https://exaveltech.com)
 * 💼 **LinkedIn:** [linkedin.com/company/exavel-technologies](https://linkedin.com/company/exavel-technologies)
 * 🐦 **X (Twitter):** [x.com/ExavelTech](https://x.com/ExavelTech)
 
